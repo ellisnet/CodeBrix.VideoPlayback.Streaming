@@ -1,0 +1,20 @@
+THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
+
+CodeBrix.VideoPlayback.Streaming is a player client for live video streams over
+HTTP, HTTPS, RTSP and RTSPS.
+CodeBrix.VideoPlayback.Streaming does not incorporate any third-party source
+code into its own assemblies. The WebM reader, the live clock and the change of
+playback speed were written for this project from public specifications.
+
+Jeremy Ellis and contributors license the CodeBrix.VideoPlayback.Streaming
+project to you under the terms set forth in the LICENSE file, which is located
+at the root of this repository.
+
+If you have any questions about any third-party code or services referenced
+here, or if you believe that any third-party code has been included in
+CodeBrix.VideoPlayback.Streaming in error, please open a new issue at:
+https://github.com/ellisnet/CodeBrix.VideoPlayback.Streaming/issues
+
+================================================================================
+
+END OF THIRD-PARTY SOFTWARE NOTICES AND INFORMATION
