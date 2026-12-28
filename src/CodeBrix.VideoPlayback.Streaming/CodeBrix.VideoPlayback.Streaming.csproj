@@ -69,9 +69,9 @@
 
   <ItemGroup>
     <PackageReference Include="CodeBrix.Audio.Opus.BsdLicenseForever" Version="1.0.340.1342" />
-    <PackageReference Include="CodeBrix.VideoEncoding.Streaming.Core.MitLicenseForever" Version="1.0.361.1" />
+    <PackageReference Include="CodeBrix.VideoEncoding.Streaming.Core.MitLicenseForever" Version="1.0.362.423" />
     <PackageReference Include="CodeBrix.VideoEncoding.Vpx.BsdLicenseForever" Version="1.0.358.403" />
-    <PackageReference Include="CodeBrix.VideoPlayback.MitLicenseForever" Version="1.0.358.180" />
+    <PackageReference Include="CodeBrix.VideoPlayback.MitLicenseForever" Version="1.0.362.375" />
   </ItemGroup>
 
   <ItemGroup>
